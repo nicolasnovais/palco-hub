@@ -235,7 +235,7 @@ async function connect(){
 const prods=()=>{const m=new Map(base.map(p=>[p.id,p]));for(const id in S.products)m.set(id,{...(m.get(id)||{}),...S.products[id],id});return [...m.values()].filter(p=>!p.hidden).map(p=>({status:'ideia',lo:0,price:0,...p}))};
 const P=id=>prods().find(p=>p.id===id);
 const per=p=>p.price*p.lo/100;
-const IMG=new Set(APP.pub?[]:base.map(p=>p.id));
+const IMG=new Set(APP.imgs||(APP.pub?[]:base.map(p=>p.id)));
 const src=p=>/^data:image\//.test(p.img||'')?p.img:IMG.has(p.id)?`img/${p.id}.webp`:'';
 const ICO={bag:'M5 8h14l1 12H4zM9 11V6a3 3 0 0 1 6 0v5',drop:'M12 3c4 5 6 7.5 6 11a6 6 0 0 1-12 0c0-3.5 2-6 6-11zM9.5 14.5a2.5 2.5 0 0 0 2.5 2.5',shirt:'M8 4 3 7l2 4 2-1v10h10V10l2 1 2-4-5-3a4 4 0 0 1-8 0z',lamp:'M8 3h8l4 9H4zM12 12v8M8 20h8',phone:'M7 3h10v18H7zM11 18h2',cup:'M5 6h11v8a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5zM16 8h2a2.5 2.5 0 0 1 0 5h-2',brush:'M14 4l6 6-7 7-6-6zM7 11l-3 9 9-3'};
 const pic=(p,c='')=>src(p)?`<button class="ph ${c}" data-img="${esc(p.id)}" aria-label="Ampliar foto de ${esc(p.name)}"><img src="${esc(src(p))}" alt="" loading="lazy"></button>`:`<span class="ph ic ${c}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ICO[p.ico]||ICO.bag}"/></svg></span>`;

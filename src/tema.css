@@ -119,7 +119,7 @@ dialog::backdrop{background:#3a0a1a59;backdrop-filter:blur(4px)}dialog form{disp
  nav{inset:0 auto 0 0;width:224px;flex-direction:column;gap:4px;padding:148px 14px 20px;border:0;border-right:1px solid var(--line);border-radius:0;box-shadow:none;background:#fff}
  nav button{flex:none;grid-template-columns:22px 1fr;justify-items:start;align-items:center;gap:13px;padding:12px 14px;font-size:15px;letter-spacing:-.01em;border-radius:14px}
  nav button:hover{background:var(--soft)}nav [aria-current=page]{background:var(--blush)!important}
- main{margin:0;max-width:1500px;padding:32px 36px 60px 260px}
+ main{margin:0;max-width:none;padding:32px max(36px,calc((100% - 224px - 1240px) / 2)) 60px calc(224px + max(36px,calc((100% - 224px - 1240px) / 2)))}
  .seg{margin-inline:0;padding-inline:0}
  .cols{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
  .goal{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}

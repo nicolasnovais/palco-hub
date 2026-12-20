@@ -1,5 +1,5 @@
 /* Edição pública: identidade, textos e dados de exemplo. Tudo aqui é fictício. */
-const APP={pub:true,name:'Palco Hub',handle:'@seuperfil',people:['Apresentação','Apoio'],segs:['all','fit','fila'],lede:{}};
+const APP={pub:true,imgs:['p1','p2','p3','p4','p5','p6'],name:'Palco Hub',handle:'@seuperfil',people:['Apresentação','Apoio'],segs:['all','fit','fila'],lede:{}};
 const base=[];
 const SETUP=['Celular 100% e carregador do lado','Não perturbe ligado','Internet testada com um vídeo de 10 segundos','Câmera na altura dos olhos','Luz na frente do rosto','Fundo limpo','Água por perto','Produtos na ordem da fila','Preços conferidos na vitrine da live','Título e capa escolhidos'];
 const POSTS=['1 vídeo curto com produto marcado','1 Reels','1 Story com o link'];

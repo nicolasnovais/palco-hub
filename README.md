@@ -18,9 +18,12 @@ Painel de operação para quem vende em live: influencers, afiliados do TikTok S
 
 | Live | Publis | Resultados | No celular |
 |---|---|---|---|
-| ![Live](docs/live.png) | ![Publis](docs/publis.png) | ![Resultados](docs/resultados.png) | ![Celular](docs/celular.png) |
+| ![Live](docs/live-aovivo.png) | ![Publis](docs/publis.png) | ![Resultados](docs/resultados.png) | ![Celular](docs/celular.png) |
 
 ## Como usar
+
+O passo a passo com prints de cada tela está no [manual de uso em PDF](docs/manual-palco-hub.pdf).
+
 
 1. Abra a versão publicada no GitHub Pages, ou baixe o `index.html` e abra no navegador.
 2. Na primeira visita o app carrega dados de exemplo. Quando quiser começar de verdade, toque em **Começar do zero**.
@@ -41,6 +44,10 @@ Painel de operação para quem vende em live: influencers, afiliados do TikTok S
 - Para mudar textos, roteiros ou dados de exemplo, edite `src/dados.js` e rode `python build.py`.
 - Funciona offline como PWA (`manifest.webmanifest` e `sw.js`).
 - Fonte Plus Jakarta Sans, do Google Fonts.
+
+## Fotos de exemplo
+
+As fotos dos produtos de exemplo são do [Unsplash](https://unsplash.com/license) e podem ser usadas de graça: [sérum](https://unsplash.com/photos/GjJZ5HBl2qQ), [luminária](https://unsplash.com/photos/at5-1nW3UCY), [camiseta](https://unsplash.com/photos/4rUYuwJ2vGw), [caneca](https://unsplash.com/photos/kPvefJza8Kg), [pincéis](https://unsplash.com/photos/PEttXYw9hi8) e [suporte](https://unsplash.com/photos/H65vLv6Wc7c). Os produtos, marcas e números são fictícios.
 
 ## Licença
 

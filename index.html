@@ -140,7 +140,7 @@ dialog::backdrop{background:#3a0a1a59;backdrop-filter:blur(4px)}dialog form{disp
  nav{inset:0 auto 0 0;width:224px;flex-direction:column;gap:4px;padding:148px 14px 20px;border:0;border-right:1px solid var(--line);border-radius:0;box-shadow:none;background:#fff}
  nav button{flex:none;grid-template-columns:22px 1fr;justify-items:start;align-items:center;gap:13px;padding:12px 14px;font-size:15px;letter-spacing:-.01em;border-radius:14px}
  nav button:hover{background:var(--soft)}nav [aria-current=page]{background:var(--blush)!important}
- main{margin:0;max-width:1500px;padding:32px 36px 60px 260px}
+ main{margin:0;max-width:none;padding:32px max(36px,calc((100% - 224px - 1240px) / 2)) 60px calc(224px + max(36px,calc((100% - 224px - 1240px) / 2)))}
  .seg{margin-inline:0;padding-inline:0}
  .cols{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}
  .goal{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
@@ -360,7 +360,7 @@ const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
 const ls={get(k,f){try{return JSON.parse(localStorage.getItem(k))??f}catch(e){return f}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}}};
 
 /* Edição pública: identidade, textos e dados de exemplo. Tudo aqui é fictício. */
-const APP={pub:true,name:'Palco Hub',handle:'@seuperfil',people:['Apresentação','Apoio'],segs:['all','fit','fila'],lede:{}};
+const APP={pub:true,imgs:['p1','p2','p3','p4','p5','p6'],name:'Palco Hub',handle:'@seuperfil',people:['Apresentação','Apoio'],segs:['all','fit','fila'],lede:{}};
 const base=[];
 const SETUP=['Celular 100% e carregador do lado','Não perturbe ligado','Internet testada com um vídeo de 10 segundos','Câmera na altura dos olhos','Luz na frente do rosto','Fundo limpo','Água por perto','Produtos na ordem da fila','Preços conferidos na vitrine da live','Título e capa escolhidos'];
 const POSTS=['1 vídeo curto com produto marcado','1 Reels','1 Story com o link'];
@@ -466,7 +466,7 @@ async function connect(){
 const prods=()=>{const m=new Map(base.map(p=>[p.id,p]));for(const id in S.products)m.set(id,{...(m.get(id)||{}),...S.products[id],id});return [...m.values()].filter(p=>!p.hidden).map(p=>({status:'ideia',lo:0,price:0,...p}))};
 const P=id=>prods().find(p=>p.id===id);
 const per=p=>p.price*p.lo/100;
-const IMG=new Set(APP.pub?[]:base.map(p=>p.id));
+const IMG=new Set(APP.imgs||(APP.pub?[]:base.map(p=>p.id)));
 const src=p=>/^data:image\//.test(p.img||'')?p.img:IMG.has(p.id)?`img/${p.id}.webp`:'';
 const ICO={bag:'M5 8h14l1 12H4zM9 11V6a3 3 0 0 1 6 0v5',drop:'M12 3c4 5 6 7.5 6 11a6 6 0 0 1-12 0c0-3.5 2-6 6-11zM9.5 14.5a2.5 2.5 0 0 0 2.5 2.5',shirt:'M8 4 3 7l2 4 2-1v10h10V10l2 1 2-4-5-3a4 4 0 0 1-8 0z',lamp:'M8 3h8l4 9H4zM12 12v8M8 20h8',phone:'M7 3h10v18H7zM11 18h2',cup:'M5 6h11v8a5 5 0 0 1-5 5h-1a5 5 0 0 1-5-5zM16 8h2a2.5 2.5 0 0 1 0 5h-2',brush:'M14 4l6 6-7 7-6-6zM7 11l-3 9 9-3'};
 const pic=(p,c='')=>src(p)?`<button class="ph ${c}" data-img="${esc(p.id)}" aria-label="Ampliar foto de ${esc(p.name)}"><img src="${esc(src(p))}" alt="" loading="lazy"></button>`:`<span class="ph ic ${c}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ICO[p.ico]||ICO.bag}"/></svg></span>`;

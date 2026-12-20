@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Palco Hub · Manual de uso</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+@page{size:297mm 167mm;margin:0}
+*{box-sizing:border-box}
+:root{--ruby:#b0174a;--grad:linear-gradient(135deg,#cf2a60,#930f3b);--ink:#1d1418;--dim:#6f5d64;--blush:#fdeaf0;--line:#f1dfe5}
+html,body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pg{width:297mm;height:167mm;position:relative;overflow:hidden;page-break-after:always;padding:14mm 16mm;display:grid;grid-template-columns:96mm 1fr;gap:10mm;align-items:center;background:#fff}
+.pg:last-child{page-break-after:auto}
+.pg::after{content:attr(data-n);position:absolute;right:16mm;bottom:7mm;font-size:9pt;color:var(--dim);font-weight:600}
+.pg::before{content:'Palco Hub · Manual de uso';position:absolute;left:16mm;bottom:7mm;font-size:9pt;color:var(--dim);font-weight:600}
+.tag{display:inline-block;background:var(--blush);color:var(--ruby);font-weight:700;font-size:9pt;padding:1.4mm 3.4mm;border-radius:99px;margin-bottom:4mm;letter-spacing:.02em}
+h1{font-size:30pt;line-height:1.05;letter-spacing:-.035em;margin:0 0 4mm;font-weight:800}
+h2{font-size:22pt;line-height:1.1;letter-spacing:-.03em;margin:0 0 4mm;font-weight:800}
+p{font-size:10.5pt;line-height:1.5;margin:0 0 3mm;color:#3b2f34}
+ol,ul{margin:0;padding:0;list-style:none;counter-reset:n}
+li{font-size:10pt;line-height:1.45;margin:0 0 2.6mm;padding-left:8mm;position:relative;color:#3b2f34}
+ol li::before{counter-increment:n;content:counter(n);position:absolute;left:0;top:.2mm;width:5.4mm;height:5.4mm;border-radius:50%;background:var(--grad);color:#fff;font-size:8pt;font-weight:800;display:grid;place-content:center}
+ul li::before{content:'';position:absolute;left:1.6mm;top:2mm;width:2.2mm;height:2.2mm;border-radius:50%;background:var(--ruby)}
+b{color:var(--ink)}
+.shot{border-radius:5mm;overflow:hidden;box-shadow:0 6mm 14mm -6mm #5a102855,0 0 0 1px var(--line);background:#fff}
+.shot img{display:block;width:100%}
+.tip{background:var(--blush);border-radius:4mm;padding:3mm 4mm;font-size:9.5pt;line-height:1.45;color:#5b2236;margin-top:3mm}
+.tip b{color:var(--ruby)}
+/* capa */
+.capa{grid-template-columns:110mm 1fr;background:radial-gradient(circle at 80% 20%,#fff,#fdeaf0 75%)}
+.capa::before,.capa::after{display:none}
+.logo{width:20mm;height:20mm;border-radius:6mm;background:var(--grad);color:#fff;font-weight:800;font-size:15pt;display:grid;place-content:center;box-shadow:0 6mm 12mm -5mm #b0174a99;margin-bottom:8mm}
+.capa h1{font-size:40pt}
+.capa .sub{font-size:13pt;color:var(--dim);line-height:1.45}
+.capa .url{margin-top:8mm;font-size:10pt;font-weight:700;color:var(--ruby)}
+.capa .shot{transform:rotate(-2deg)}
+.dupla{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+.cel{display:grid;grid-template-columns:1fr 62mm;gap:14mm;align-items:center;padding-right:10mm}.cel li{font-size:11.5pt;margin-bottom:3.6mm}
+.idx li{font-size:11pt;margin-bottom:3.2mm}
+.fim{grid-template-columns:1fr;text-align:center;background:radial-gradient(circle at 50% 30%,#fff,#fdeaf0 80%)}
+.fim::before{display:none}
+.fim .logo{margin:0 auto 6mm}
+</style>
+</head>
+<body>
+
+<section class="pg capa">
+  <div>
+    <div class="logo">PH</div>
+    <h1>Palco Hub</h1>
+    <p class="sub">Manual de uso. Da preparação da live ao pagamento da publi, em um painel só.</p>
+    <p class="url">nicolasnovais.github.io/palco-hub</p>
+  </div>
+  <div class="shot"><img src="../docs/capa.png" alt=""></div>
+</section>
+
+<section class="pg" data-n="2">
+  <div>
+    <span class="tag">Visão geral</span>
+    <h2>O que é o Palco Hub</h2>
+    <p>Um painel gratuito para quem vende em live: influencers, afiliados do TikTok Shop e equipes pequenas. Abre no navegador do computador ou do celular, sem cadastro e sem mensalidade.</p>
+    <p>Cada aba cuida de uma parte do trabalho:</p>
+  </div>
+  <ul class="idx">
+    <li><b>Hoje</b>: meta da próxima live, checklist de preparação, tarefas da equipe e entregas para marcas.</li>
+    <li><b>Produtos</b>: preço, comissão e quantas vendas faltam para cada meta de ganho.</li>
+    <li><b>Live</b>: cronômetro, fila de produtos, contador de vendas e roteiro.</li>
+    <li><b>Conteúdo</b>: plano de posts da semana e frases para abrir vídeos.</li>
+    <li><b>Publis</b>: parcerias com marcas, da conversa ao pagamento, e o kit de mídia.</li>
+    <li><b>Números</b>: ganho do mês, produtos que mais renderam e histórico das lives.</li>
+  </ul>
+</section>
+
+<section class="pg" data-n="3">
+  <div>
+    <span class="tag">Primeiro acesso</span>
+    <h2>Comece em 4 passos</h2>
+    <ol>
+      <li>Abra o site. Na primeira visita aparecem <b>dados de exemplo</b> para você ver tudo funcionando.</li>
+      <li>Quando quiser começar de verdade, toque em <b>Começar do zero</b> na aba Hoje.</li>
+      <li>Abra os <b>Ajustes</b> (o botão ao lado de "Salvo aqui") e preencha o nome do hub, o seu @, as pessoas da equipe e a meta de ganho do mês.</li>
+      <li>Cadastre seus produtos na aba <b>Produtos</b>.</li>
+    </ol>
+    <div class="tip"><b>Dica:</b> no celular, use "Adicionar à tela inicial" no menu do navegador. O Palco Hub abre como app, mesmo sem internet.</div>
+  </div>
+  <div class="shot"><img src="../docs/ajustes.png" alt=""></div>
+</section>
+
+<section class="pg" data-n="4">
+  <div>
+    <span class="tag">Aba Hoje</span>
+    <h2>O seu dia em uma tela</h2>
+    <ul>
+      <li><b>Meta da próxima live:</b> o anel mostra quantas vendas buscar. Depois de três lives seguidas na meta, ela sobe sozinha. Use <b>Mudar meta</b> para ajustar à mão.</li>
+      <li><b>Na fila da live:</b> as fotos dos produtos que você vai mostrar, na ordem.</li>
+      <li><b>Antes de entrar ao vivo:</b> marque cada item do checklist. A barra enche conforme você avança.</li>
+      <li><b>Tarefas da equipe:</b> escreva a tarefa, escolha quem faz e toque em Adicionar.</li>
+      <li><b>Entregas para marcas:</b> as próximas publis com prazo.</li>
+    </ul>
+  </div>
+  <div class="shot"><img src="../docs/hoje.png" alt=""></div>
+</section>
+
+<section class="pg" data-n="5">
+  <div>
+    <span class="tag">Aba Produtos</span>
+    <h2>Escolha o que vale a pena vender</h2>
+    <ul>
+      <li>Cada cartão mostra <b>preço, comissão e vendas em 7 dias</b>, e quanto do volume vem de live ou de vídeo.</li>
+      <li>A faixa rosa diz quanto você ganha por venda e <b>quantas vendas faltam para ganhar R$ 100</b>.</li>
+      <li>Mude a situação de cada produto: Ideia, Amostra pedida, Na mão, Na fila da live ou Pausado.</li>
+      <li>Em <b>Editar</b> você muda preço, comissão, link, a frase de abertura, como demonstrar e a foto.</li>
+      <li>Os filtros no topo mostram todos, os melhores para live ou só os da fila.</li>
+    </ul>
+  </div>
+  <div class="shot"><img src="../docs/produtos.png" alt=""></div>
+</section>
+
+<section class="pg" data-n="6">
+  <div>
+    <span class="tag">Aba Live · antes</span>
+    <h2>Monte a fila e o roteiro</h2>
+    <ul>
+      <li>Em <b>Escolher produtos</b>, selecione o que entra na live. Use as setas para mudar a ordem e o × para tirar.</li>
+      <li>Toque em <b>O que falar e mostrar</b> para ver a frase e a demonstração de cada produto.</li>
+      <li>No <b>Roteiro</b>, escolha o formato: giro de produtos, perguntas e respostas, unboxing ou live com marca. Cada bloco traz o tempo e frases prontas.</li>
+      <li>Quando estiver pronta, toque em <b>Começar a live</b>.</li>
+    </ul>
+  </div>
+  <div class="shot"><img src="../docs/live.png" alt=""></div>
+</section>
+
+<section class="pg" data-n="7">
+  <div>
+    <span class="tag">Aba Live · ao vivo</span>
+    <h2>Conte cada venda na hora</h2>
+    <ul>
+      <li>O cronômetro corre e o roteiro destaca o bloco da vez ("Agora: ...").</li>
+      <li>A cada venda, toque em <b>+</b> no produto. Errou? Toque em <b>−</b>.</li>
+      <li>No topo aparecem as vendas contra a meta e a comissão estimada.</li>
+      <li>No fim, toque em <b>Encerrar e salvar</b>. A live vai para a aba Números. <b>Descartar</b> apaga a contagem.</li>
+    </ul>
+    <div class="tip"><b>Dica:</b> deixe esta aba aberta num segundo aparelho, com alguém do apoio contando as vendas enquanto você apresenta.</div>
+  </div>
+  <div class="shot"><img src="../docs/live-aovivo.png" alt=""></div>
+</section>
+
+<section class="pg" data-n="8">
+  <div>
+    <span class="tag">Aba Conteúdo</span>
+    <h2>Planeje a semana de posts</h2>
+    <ul>
+      <li>Os <b>próximos 7 dias</b> aparecem com um tema sugerido para cada dia.</li>
+      <li>Em <b>Planejar post</b>, escolha o dia, o formato (TikTok, Reels, Story), o título e o produto marcado.</li>
+      <li>Marque o post como feito quando publicar. O × apaga o plano.</li>
+      <li>Em <b>Frases para abrir o vídeo</b>, toque em Copiar e cole na legenda ou no roteiro.</li>
+    </ul>
+    <div class="tip"><b>Por quê:</b> os produtos mais vendidos vendem quase tudo por vídeo. Grave o produto em uso, mostre o preço e marque o link.</div>
+  </div>
+  <div class="shot"><img src="../docs/conteudo.png" alt=""></div>
+</section>
+
+<section class="pg" data-n="9">
+  <div>
+    <span class="tag">Aba Publis</span>
+    <h2>Parcerias, do sim ao pagamento</h2>
+    <ul>
+      <li>Toque em <b>Nova publi</b> e preencha marca, entrega, canal, valor e prazo.</li>
+      <li>Mova cada publi pelas etapas: <b>Em conversa, Fechada, Em produção, Publicada</b>.</li>
+      <li>Marque <b>Pagamento recebido</b> quando o dinheiro cair. Os totais no topo mostram o que está a receber e o que já foi recebido.</li>
+    </ul>
+  </div>
+  <div class="shot"><img src="../docs/publis.png" alt=""></div>
+</section>
+
+<section class="pg" data-n="10">
+  <div>
+    <span class="tag">Aba Publis · kit de mídia</span>
+    <h2>Seu kit de mídia pronto</h2>
+    <ul>
+      <li>Em <b>Editar números</b>, coloque seguidores no TikTok e no Instagram, views por vídeo, pessoas na live e o seu preço por vídeo e por live.</li>
+      <li>Toque em <b>Copiar apresentação</b> e cole na conversa com a marca.</li>
+    </ul>
+    <div class="tip"><b>Dica:</b> atualize os números uma vez por mês, antes de mandar propostas.</div>
+  </div>
+  <div class="shot"><img src="kit.png" alt=""></div>
+</section>
+
+<section class="pg" data-n="11">
+  <div>
+    <span class="tag">Aba Números</span>
+    <h2>Veja o que deu resultado</h2>
+    <ul>
+      <li><b>Ganho do mês</b>: comissão das lives mais publis recebidas, contra a meta que você definiu.</li>
+      <li>Escolha o período: 7, 30 ou 90 dias, ou tudo.</li>
+      <li>Veja lives, vendas, comissão e <b>comissão por hora</b>, os produtos que mais renderam e as vendas de cada live.</li>
+      <li>No <b>Histórico</b>, use <b>Registrar live</b> para lançar uma live que você não contou no app.</li>
+    </ul>
+    <div class="tip"><b>Atenção:</b> a comissão é uma estimativa feita com o preço e a taxa de cada produto. Corrija com o valor real da central de afiliados quando ele sair.</div>
+  </div>
+  <div class="shot"><img src="../docs/resultados.png" alt=""></div>
+</section>
+
+<section class="pg" data-n="12">
+  <div>
+    <span class="tag">Seus dados</span>
+    <h2>Onde ficam os seus dados</h2>
+    <ul>
+      <li>Tudo é salvo <b>automaticamente neste navegador</b>, a cada toque. O selo "Salvo aqui" confirma.</li>
+      <li><b>Nada é enviado para servidor nenhum.</b> Ninguém além de você vê os seus números.</li>
+      <li>Se você limpar os dados do navegador, trocar de navegador ou de aparelho, os dados não vão junto.</li>
+      <li>Em <b>Ajustes</b>, use <b>Baixar backup</b> de vez em quando. Para levar tudo a outro aparelho, use <b>Restaurar backup</b> lá.</li>
+      <li>Em <b>Números</b>, <b>Baixar CSV</b> gera as lives e as vendas por produto para abrir no Excel ou no Google Sheets.</li>
+    </ul>
+  </div>
+  <div class="shot" style="width:118mm;justify-self:center"><img src="ajustes-dialogo.png" alt=""></div>
+</section>
+
+<section class="pg" data-n="13">
+  <div class="cel" style="grid-column:1/-1">
+    <div>
+      <span class="tag">No celular</span>
+      <h2>Rotina de um dia de live</h2>
+      <ol>
+        <li><b>De manhã</b>, na aba Hoje: confira a meta e divida as tarefas.</li>
+        <li><b>Durante o dia</b>, em Conteúdo: grave e publique o vídeo do dia com o produto marcado.</li>
+        <li><b>Uma hora antes</b>, em Live: monte a fila e escolha o roteiro.</li>
+        <li><b>Antes de entrar</b>, em Hoje: passe o checklist inteiro.</li>
+        <li><b>Ao vivo</b>, em Live: conte cada venda com o + e siga o bloco da vez.</li>
+        <li><b>No fim</b>: Encerrar e salvar. Veja o resultado em Números.</li>
+      </ol>
+    </div>
+    <div class="shot" style="border-radius:7mm"><img src="../docs/celular.png" alt=""></div>
+  </div>
+</section>
+
+<section class="pg fim">
+  <div>
+    <div class="logo">PH</div>
+    <h2>Boa live!</h2>
+    <p>Palco Hub é gratuito e de código aberto, sob a licença MIT.</p>
+    <p class="url" style="color:var(--ruby);font-weight:700">nicolasnovais.github.io/palco-hub</p>
+    <p style="color:var(--dim);font-size:9pt;margin-top:6mm">Produtos, marcas e números das telas são fictícios. Fotos de exemplo: Unsplash.</p>
+  </div>
+</section>
+
+</body>
+</html>
