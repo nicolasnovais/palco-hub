@@ -1,0 +1,7 @@
+# Backups e exportações do app têm dados pessoais
+*.json
+*.csv
+.playwright-mcp/
+__pycache__/
+.DS_Store
+Thumbs.db
