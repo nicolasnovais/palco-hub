@@ -137,8 +137,9 @@ h1{min-width:0}#h-n{overflow:hidden;text-overflow:ellipsis}
 .hd{display:flex;gap:8px;align-items:center;flex:none}
 #set{width:40px;height:40px;border:1px solid var(--line);border-radius:13px;background:#fff;color:var(--dim);display:grid;place-content:center}#set:hover{background:var(--blush);color:var(--ruby)}
 #set svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round}
-#splash{position:fixed;inset:0;z-index:100;background:radial-gradient(circle at 50% 38%,#fff,#fdeaf0 85%);display:grid;place-content:center;justify-items:center;gap:16px;transition:opacity .4s,visibility .4s;animation:sp-fim .4s 14s forwards}
-#splash.out{opacity:0;visibility:hidden}
+#splash{position:fixed;inset:0;z-index:100;background:radial-gradient(circle at 50% 38%,#fff,#fdeaf0 85%);display:grid;place-content:center;justify-items:center;gap:16px;transition:opacity .7s ease,visibility .7s,transform .7s ease;animation:sp-fim .4s 14s forwards}
+#splash.out{opacity:0;visibility:hidden;transform:scale(1.03)}
+#splash .bar i{transition:width .9s cubic-bezier(.4,0,.2,1)}
 @keyframes sp-fim{to{opacity:0;visibility:hidden}}
 .sp-r{position:relative;width:148px;height:148px;margin-bottom:8px}
 .sp-r svg{width:100%;height:100%;animation:sp-giro 2.4s cubic-bezier(.6,.1,.3,.9) infinite}
