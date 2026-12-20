@@ -444,7 +444,7 @@ async function del(c,id){
 }
 const sync=(t,c)=>{$('sync').textContent=t;$('sync').className=c;if(c==='off')ready()};
 const T0=performance.now();let splash=true;
-function ready(now){if(!splash)return;splash=false;$('sp-b').style.width='100%';setTimeout(()=>{$('splash').classList.add('out');setTimeout(()=>$('splash').remove(),800)},now===true?0:Math.max(900,2600-(performance.now()-T0)))}
+function ready(now){if(!splash)return;splash=false;$('sp-b').style.width='100%';setTimeout(()=>{$('splash').classList.add('out');setTimeout(()=>$('splash').remove(),800)},now===true?0:Math.max(900,5000-(performance.now()-T0)))}
 function goLocal(){mode='local';let o=ls.get('hub_v1',null);if(!o&&typeof SEED==='function'){o=SEED();ls.set('hub_v1',o)}for(const c of COLS)S[c]=o?.[c]||{};sync(APP.pub?'Salvo aqui':'Neste aparelho',APP.pub?'on':'');render();ready()}
 async function connect(){
   const timer=setTimeout(()=>{if(mode==='wait')goLocal()},9000);
